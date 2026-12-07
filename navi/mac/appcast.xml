@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.3.9</title>
+        <pubDate>Mon, 07 Dec 2026 08:30:05 GMT</pubDate>
+        <sparkle:version>20261207.081331</sparkle:version>
+        <sparkle:shortVersionString>0.3.9</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>2ce86bd3b</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.3.9（mac、win）&lt;/li&gt;&lt;li&gt;fix(antigravity): 模型清单改为现问 agy models，不再停在 7 月的手抄快照&lt;/li&gt;&lt;li&gt;fix(desktop): 健康探测不再直接依赖窗口桥；开关只在拿到壳这一回的回答后才能点&lt;/li&gt;&lt;li&gt;fix(settings): 导航自己滚，矮窗口里每一项都够得着；桌面应用一节补齐握手失败、外部变化与读屏名&lt;/li&gt;&lt;li&gt;refactor(mac): AppBridge 只管收发，状态和动作由 AppDelegate 起来时装进来&lt;/li&gt;&lt;li&gt;feat(desktop): 设置页新增「桌面应用」，应用菜单 / 托盘里那几项在这里也能点&lt;/li&gt;&lt;li&gt;fix(web): 文档本身永远不滚，滚动区滚到头的余量不再把整页提上去&lt;/li&gt;&lt;li&gt;fix(web): 浮层首帧不再落到视口外，点选执行器不再把整页提上去&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.3.9/Navi-0.3.9.dmg" length="78232675" type="application/octet-stream" sparkle:edSignature="51+2/ySP09WB1RcqxXE34eFMf499z9mx96kGQW5JYWTqiquZj1yWMCDa69O8qPymWTkbyErAWT75w58pQ+uPDA=="></enclosure>
+      </item>
+    <item>
         <title>0.3.8</title>
         <pubDate>Tue, 01 Dec 2026 03:20:19 GMT</pubDate>
         <sparkle:version>20261201.030023</sparkle:version>
@@ -116,6 +126,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: N4QM1DOzs4lGogy28HzIhQ9wepC4ybapC1uGLz/NSpA8O9wXvfXj9gJ/surBBgfG2abrMt3VEdjK0rv3bnI1AA==
-length: 34660
+edSignature: 2tNNZe4gdcUGVq63M5uaviNmTxn3jPbtt/nLRY+UbB7c3ORj5dLkv70TLKQ4vobDS/l3OHwNm/YRsfX/jiZEAg==
+length: 36256
 -->
