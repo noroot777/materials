@@ -5,17 +5,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
-        <title>Navi 0.3.9</title>
-        <pubDate>Mon, 07 Dec 2026 08:30:07 GMT</pubDate>
-        <sparkle:version>20261207.081331</sparkle:version>
-        <sparkle:shortVersionString>0.3.9</sparkle:shortVersionString>
+        <title>Navi 0.3.10</title>
+        <pubDate>Sat, 12 Dec 2026 12:37:37 GMT</pubDate>
+        <sparkle:version>20261212.122111</sparkle:version>
+        <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
         <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
         <sparkle:informationalUpdate></sparkle:informationalUpdate>
-        <link>https://github.com/noroot777/navi/releases/tag/v0.3.9</link>
-        <description>&lt;p&gt;Ash 改名为 Navi。新版换了应用标识，没法从 Ash 里直接更新：点「了解更多」下载 Navi，拖进「应用程序」后打开一次，它会接过 Navi 的设置、数据和登录项，并把旧的 Ash.app 移到废纸篓。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.3.9（mac、win）&lt;/li&gt;&lt;li&gt;fix(antigravity): 模型清单改为现问 agy models，不再停在 7 月的手抄快照&lt;/li&gt;&lt;li&gt;fix(desktop): 健康探测不再直接依赖窗口桥；开关只在拿到壳这一回的回答后才能点&lt;/li&gt;&lt;li&gt;fix(settings): 导航自己滚，矮窗口里每一项都够得着；桌面应用一节补齐握手失败、外部变化与读屏名&lt;/li&gt;&lt;li&gt;refactor(mac): AppBridge 只管收发，状态和动作由 AppDelegate 起来时装进来&lt;/li&gt;&lt;li&gt;feat(desktop): 设置页新增「桌面应用」，应用菜单 / 托盘里那几项在这里也能点&lt;/li&gt;&lt;li&gt;fix(web): 文档本身永远不滚，滚动区滚到头的余量不再把整页提上去&lt;/li&gt;&lt;li&gt;fix(web): 浮层首帧不再落到视口外，点选执行器不再把整页提上去&lt;/li&gt;&lt;/ul&gt;</description>
+        <link>https://github.com/noroot777/navi/releases/tag/v0.3.10</link>
+        <description>&lt;p&gt;Ash 改名为 Navi。新版换了应用标识，没法从 Ash 里直接更新：点「了解更多」下载 Navi，拖进「应用程序」后打开一次，它会接过 Navi 的设置、数据和登录项，并把旧的 Ash.app 移到废纸篓。&lt;/p&gt;&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.3.10（mac、win）&lt;/li&gt;&lt;li&gt;统一持续模式的模型继承与校验，修复切换模型和验证面板的档位选择&lt;/li&gt;&lt;li&gt;为 Codex 6.3 Astra 接入原生持续模式，补齐目录探测与继承模型校验&lt;/li&gt;&lt;li&gt;fix(trace): 文件路径不进有损收短；认不出的路径不拿来数文件&lt;/li&gt;&lt;li&gt;fix(trace): agy 长参数先收短大正文，路径照样留着；认不出的文件不并成一个&lt;/li&gt;&lt;li&gt;fix(trace): agy 的工具调用说出读了哪个文件、跑了哪条命令&lt;/li&gt;&lt;li&gt;ui(子任务): 子任务上记的待办看得见了——「子任务」格每行挂自己的「N 待办」，侧栏最外层那一行汇总名下整棵&lt;/li&gt;&lt;li&gt;ui(子智能体): 待办跟着记它的那一个走——子智能体记的收进它那一行点开里，最底下那一行只装主会话自己的&lt;/li&gt;&lt;li&gt;fix(menu): 挂在顶层的菜单接管键盘——打开即进第一项、↑↓ 走、Tab 收起回到键上&lt;/li&gt;&lt;li&gt;fix(menu): 「更多」等头带菜单挂到页面顶层按视口定位，窄、矮时每一项都够得着；放大键不再重复计宽&lt;/li&gt;&lt;li&gt;fix(viewer): 头带在最窄面板下也守住一行——名字留宽、关闭常在、放不下的进「更多」&lt;/li&gt;&lt;li&gt;fix(viewer): 「查看」那一格头带收成一行图标；单文件 diff 撑满、整份新增只留一列行号&lt;/li&gt;&lt;/ul&gt;</description>
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hXsFUdC1zO1ZVs0xrjrMJiwbEZ/przuWXaLm16r3eaWwYSRBciVPcEf4+MXUnUYU68pguw+nCQMEYRe0ZC6DCA==
-length: 2279
+edSignature: 98s/JpthGL4vV4pktCi1B9Q98lF3oDQFFBIiY9mCO/l31UunDftqfeyWZCItieip9zJEDeAyM5S0ThtG3MakBg==
+length: 2886
 -->
