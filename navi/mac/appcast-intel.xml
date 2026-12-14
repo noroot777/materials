@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.3.11</title>
+        <pubDate>Mon, 14 Dec 2026 15:04:36 GMT</pubDate>
+        <sparkle:version>20261214.140657</sparkle:version>
+        <sparkle:shortVersionString>0.3.11</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>d64194a2e</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.3.11（mac、win）&lt;/li&gt;&lt;li&gt;Navi MCP 去掉重复注册的 Bot 工具，修启动即崩&lt;/li&gt;&lt;li&gt;新建项目时写上 avatar 列，修 server 构建报错&lt;/li&gt;&lt;li&gt;项目头像可以自己设：仓库图标、字母、图标、Emoji、图案、上传&lt;/li&gt;&lt;li&gt;窄栏把 14 天没动静的项目叠进文件夹&lt;/li&gt;&lt;li&gt;窄栏改到 56px，不再按红绿灯撑宽&lt;/li&gt;&lt;li&gt;窄栏去掉待处理数角标，项目头像改成浅色底同色字&lt;/li&gt;&lt;li&gt;Bot 审查第 2 轮：每次作废都跟一趟读（快照层与任务卡片同一条不变量）、头像上传在 StrictMode 下能落地&lt;/li&gt;&lt;li&gt;Bot 审查第 1 轮：快照屏障、设置按基线提交、定时实时追平、头像按子树拼、上传与提交绑定、历史翻页、按身份跳转、最后一句跨会话&lt;/li&gt;&lt;li&gt;Bot 界面：侧栏、对话页、记忆/定时/搜索面板、新建与设置、任务页来源&lt;/li&gt;&lt;li&gt;Bot 回顾审查第 4 轮：回合还在不在跑只问写端的活动登记（团队排队、重跑、崩过的老行同一个判据）；一次性定时的时刻要写明时区&lt;/li&gt;&lt;li&gt;Bot 回顾审查第 3 轮：没整理完按回合实际占的日子判、跟动静同一份区间；没收尾的旧回合按会话身份判活着没有；原样再存定时的时间不按新排期校验&lt;/li&gt;&lt;li&gt;Bot 定时审查第 2 轮：配置没变的修改不换代次不撤回；回顾的动静按回合区间跟每天重叠算&lt;/li&gt;&lt;li&gt;Bot 定时审查第 1 轮：配置代次、账本取送出的那句、回顾按日判定要有正面证据&lt;/li&gt;&lt;li&gt;飞书单聊回复去哪条会话找只按凭据、不按时间挑；单聊 Bot 设置的读写共用一个号&lt;/li&gt;&lt;li&gt;Bot 定时与查工作回顾&lt;/li&gt;&lt;li&gt;Bot 记忆审查 KJxjN 第 2 轮：Bot 的写入与已读版本都绑在发请求的那一轮&lt;/li&gt;&lt;li&gt;Bot 记忆审查 KJxjN 第 1 轮：改删按看到的那一版、来源认准回合开头、分页取整&lt;/li&gt;&lt;li&gt;飞书单聊认回复改按凭据：重复正文、只发图、排队合并、引导进在跑回合都认得准；群消息只结掉不改写；单聊 Bot 设置串行保存&lt;/li&gt;&lt;li&gt;Bot 记忆审查 yAZbF 第 2 轮：老数据加 head 时按历史重建版本、近义编号整份校验&lt;/li&gt;&lt;li&gt;失败身份在执行尝试起跑那一笔让位：重试倒在 running 之前的启动检查上也是新的一次失败（新回报、新账、旧重派判过期）；升级时在飞的失败续聊从系统通知账上找回原身份&lt;/li&gt;&lt;li&gt;失败身份改成真跑失败那一刻（tasks.failed_at，触发器维护）：续聊、旁路回合放回原失败不换身份；Bot 回报续聊期间暂缓、放回后照送，系统通知 / 飞书代次 / 重派核对 / 账本认同一个身份&lt;/li&gt;&lt;li&gt;Bot 审查第 2 轮（新链）：重派带上那一次失败的身份、/run 占住回合后核；回报分可送/暂缓/作废，暂缓的不取消、随批送出时挪走、恢复时对账催送&lt;/li&gt;&lt;li&gt;配色菜单测试：项目体检那一发也按当前档改写，git 档不再被真实目录的体检结果盖掉&lt;/li&gt;&lt;li&gt;删掉项目群聊与 Navi 助手，飞书单聊改交给 Bot（docs/bots.md §9）&lt;/li&gt;&lt;li&gt;单栏审查第 1 轮：常用命令认准弹层的项目、弹层不被主区盖住、随手记与回顾跨项目&lt;/li&gt;&lt;li&gt;Bot 审查第 1 轮（新链）：回报送达前按事件身份核过期、代答必须带提问身份；代答账与重派限制挪出写闸，请求重试回放不重记&lt;/li&gt;&lt;li&gt;Bot 上下文审查第 3 轮：对话进度和代次改用回合序号，老种子整表作废，分隔线待补写记在切口上&lt;/li&gt;&lt;li&gt;侧栏加单栏布局，设置里可切「窄栏 / 单栏」（docs/bots.md §7）&lt;/li&gt;&lt;li&gt;Bot 复审第 2 轮：派活对象按每一句话的方向身份记，派活凭身份取&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.3.11/Navi-0.3.11-intel.dmg" length="80476395" type="application/octet-stream" sparkle:edSignature="VbszHMLtIuqNavAh+6NTb15VuKG3JveQ9Wdd4U6cZjBiZblSlvqQ3qQwk858ffKUZPDNIBwuny9p7zLcm92QDQ=="></enclosure>
+      </item>
+    <item>
         <title>0.3.10</title>
         <pubDate>Sat, 12 Dec 2026 12:37:53 GMT</pubDate>
         <sparkle:version>20261212.122111</sparkle:version>
@@ -96,6 +106,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: J4bNLGUFl5Guvou1WnCKshqYDM0qELY24e0ZTvImgMBcxj2pQXffx4FuWW4YUCCrHhjK9fdYXu5KJzQoQVXfAQ==
-length: 28771
+edSignature: xG/1oT4EuHVX28JKkhsjBk+PEAxLPbeKGk2odrWSrL1HKTqvy9fLz5IdkrQUTsUmBV0n/FOleRESUQnRcsGwCA==
+length: 33613
 -->
