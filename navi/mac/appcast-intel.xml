@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.3.12</title>
+        <pubDate>Sat, 19 Dec 2026 02:47:44 GMT</pubDate>
+        <sparkle:version>20261219.023056</sparkle:version>
+        <sparkle:shortVersionString>0.3.12</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>02b8c5954</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.3.12（mac、win）&lt;/li&gt;&lt;li&gt;Bot 派活可以说不审：dispatch_task 加 reviewer，跟建任务工具同一个口径&lt;/li&gt;&lt;li&gt;看没看见的判断每次都取全三样，不再按前两样短路跳过页面前台的订阅&lt;/li&gt;&lt;li&gt;Bot 已读按「人看得见」一处判；每一次连上都补读正文&lt;/li&gt;&lt;li&gt;Bot 已读绑到正文摆到的那一轮；说完的时刻只认每回合自己的事实&lt;/li&gt;&lt;li&gt;Bot 未读改按真实发言判：说完的时刻取回合账，看过要对话真摆在眼前&lt;/li&gt;&lt;li&gt;Bot 说完一轮还没看时，头像右上角亮一颗点&lt;/li&gt;&lt;li&gt;设置页按进来的地方定落点：项目里是项目设置，Bot 里只留系统设置&lt;/li&gt;&lt;li&gt;项目头像一节补上内边距，选项不再贴卡片边、最后一排不被裁&lt;/li&gt;&lt;li&gt;全览铺开的卡片从红绿灯那条下面起，不再压在左上角&lt;/li&gt;&lt;li&gt;revert(bot): 撤回新建 Bot 的超时核对和防重改动&lt;/li&gt;&lt;li&gt;revert(mac): 撤回输入法试装包的组字监听和鼠标分发改动&lt;/li&gt;&lt;li&gt;fix(mac): 安装前校验架构，阻止 Apple 芯片通过 Rosetta 启动误下的 Intel 版&lt;/li&gt;&lt;li&gt;fix(mac): 在输入法兼容试装包中按网页组字状态分发点击&lt;/li&gt;&lt;li&gt;fix(bot): 按请求号核对新建结果，防止重复提交和登出后重试&lt;/li&gt;&lt;li&gt;fix(web): 新建 Bot 等回包时可退出，超时重新核对列表&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.3.12/Navi-0.3.12-intel.dmg" length="80458627" type="application/octet-stream" sparkle:edSignature="X8WjzBZbQbau2ktpGA6NidDEJXtybNKfQFrAlflloN3s4dQE7D4wyNMNfdTX9D/A7M0G2MAXna7cNtkgSc+pDw=="></enclosure>
+      </item>
+    <item>
         <title>0.3.11</title>
         <pubDate>Mon, 14 Dec 2026 15:04:36 GMT</pubDate>
         <sparkle:version>20261214.140657</sparkle:version>
@@ -106,6 +116,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xG/1oT4EuHVX28JKkhsjBk+PEAxLPbeKGk2odrWSrL1HKTqvy9fLz5IdkrQUTsUmBV0n/FOleRESUQnRcsGwCA==
-length: 33613
+edSignature: Ms4O6G5m0/nRCG1lLXAVuQvKkCjGfe9VM/RD0prE4OooVh9PHrht/TbRPKHyWkKrtq4QeNwjPb6shnfrLCIhBQ==
+length: 35889
 -->
