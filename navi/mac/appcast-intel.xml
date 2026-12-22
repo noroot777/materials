@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.4.0</title>
+        <pubDate>Tue, 22 Dec 2026 16:07:45 GMT</pubDate>
+        <sparkle:version>20261222.132105</sparkle:version>
+        <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>857f27bad</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.4.0（mac、win）&lt;/li&gt;&lt;li&gt;前端指纹不再把旧分块算进去：同一份源码在哪构建都是同一个编号&lt;/li&gt;&lt;li&gt;test-hub-web-pages：补上漏改的另一句断言&lt;/li&gt;&lt;li&gt;test-hub-web-pages：跟上提示页的新文案&lt;/li&gt;&lt;li&gt;Hub 设置的文案改成人话：缺界面时先说网页还打不开，按钮就叫「上传界面」&lt;/li&gt;&lt;li&gt;会话的钥匙不进地址栏这一条提到代理最外层：点到、提交到用不了的服务时也先换道，不看服务在不在、代理回了什么&lt;/li&gt;&lt;li&gt;会话的钥匙不再进地址栏：用 POST 开出来的页面扣下应答，到地址栏那条道上凭票来取；内嵌预览提交后改地址再刷新不丢登录&lt;/li&gt;&lt;li&gt;fix(server): 几条前置合在一起合得来才算解掉；排着的交接、旧提示、失去资格的标记一并收准（审查第 1 轮）&lt;/li&gt;&lt;li&gt;删掉上一个提交误带的四个自指软链（mcp/mcp、server/server、shared/shared、web/web）&lt;/li&gt;&lt;li&gt;预览装进 iframe 时也有自己的会话：认领后整帧走内容 token，刷新和跳转都不丢登录；经 Hub 的 205 不再报错&lt;/li&gt;&lt;li&gt;Hub：手机只给会核对编号的 Hub 发请求，旧 Hub 停下来说要升级&lt;/li&gt;&lt;li&gt;fix(server): 被前置挡住的下游不再每 200ms 空转重判&lt;/li&gt;&lt;li&gt;Hub：旧库升级时几个进程同时补列不再报错；绑成的那台已不在名单里就不自动打开&lt;/li&gt;&lt;li&gt;Hub：手机每一刻都认得出连着的是哪台电脑，旧 Hub 改绑后草稿不会带到另一台&lt;/li&gt;&lt;li&gt;fix(web): 验收台主按钮读取前后不再差 1px，几何夹具页恢复可滚&lt;/li&gt;&lt;li&gt;Hub：解绑留在原页，绑定码只认自己的结果，存不下的草稿和派活改动离开前先问&lt;/li&gt;&lt;li&gt;Hub 预览的部署：nginx 模板带上可选的预览段，文档改成照做的步骤和怎么确认通了&lt;/li&gt;&lt;li&gt;feat: 合代码撞冲突——前置合不到一起自动叫醒一条去解，和目标分支冲突只提醒、点了才解&lt;/li&gt;&lt;li&gt;经 Hub 的预览入口：跟着 Hub 配没配预览域名出没，经 Hub 起的预览一律走代理&lt;/li&gt;&lt;li&gt;Hub：手机上发成了只扔发出去的那版草稿，不知道是哪台电脑之前不挂页面&lt;/li&gt;&lt;li&gt;Hub 网页切换：补浏览器回归 test:hub-machines-dom，同步 docs/hub.md&lt;/li&gt;&lt;li&gt;Hub 网页：页顶那句在宽屏上不折行，/hub 在手机宽度下横排导航，绑定卡的动作排成一行&lt;/li&gt;&lt;li&gt;test:hub-preview：经 Hub 预览的端到端回归和恶意本机用例&lt;/li&gt;&lt;li&gt;Hub 预览：独立的预览域名、自带机器标识的 token、经隧道的 WebSocket 和撤销&lt;/li&gt;&lt;li&gt;Hub：绑定卡逐台列、逐台解绑；不在线和被解绑时说清是哪台、给得出去处；用户名单列出每人的全部电脑&lt;/li&gt;&lt;li&gt;docs(hub)：手机端名下好几台电脑时怎么选、怎么换&lt;/li&gt;&lt;li&gt;Hub：手机上选哪台电脑、随时换，不在线和解绑时说清是哪台&lt;/li&gt;&lt;li&gt;Hub 网页：换一台电脑看时草稿不丢，离开就没了的东西先问一句&lt;/li&gt;&lt;li&gt;Hub 网页：状态栏最左边能换一台电脑看，标签页标题写明是哪台&lt;/li&gt;&lt;li&gt;Hub：手机上的列表、缓存、草稿按电脑分开&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.4.0/Navi-0.4.0-intel.dmg" length="80705079" type="application/octet-stream" sparkle:edSignature="mALG/IFdEbPRJw71KXn5m+MDWeJbYBqk6JBtGRQ2niKzXcgEaEKtxawQjOHL80oYAIIjKHgOVoMq1dMDGzg0BA=="></enclosure>
+      </item>
+    <item>
         <title>0.3.12</title>
         <pubDate>Sat, 19 Dec 2026 02:47:44 GMT</pubDate>
         <sparkle:version>20261219.023056</sparkle:version>
@@ -116,6 +126,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Ms4O6G5m0/nRCG1lLXAVuQvKkCjGfe9VM/RD0prE4OooVh9PHrht/TbRPKHyWkKrtq4QeNwjPb6shnfrLCIhBQ==
-length: 35889
+edSignature: N9pBsw2tA+klUA9DKTQvvzrkmOaHb7pDQQDvIMyiGYqXEzQG+k27S5OkesFhmC3mUXOL4hm/FKgVNylqcKBgCw==
+length: 40138
 -->
