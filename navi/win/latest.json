@@ -1,16 +1,16 @@
 {
-  "version": "0.3.12",
-  "notes": "- chore(release): 版本号 0.3.12（mac、win）\n- Bot 派活可以说不审：dispatch_task 加 reviewer，跟建任务工具同一个口径\n- 看没看见的判断每次都取全三样，不再按前两样短路跳过页面前台的订阅\n- Bot 已读按「人看得见」一处判；每一次连上都补读正文\n- Bot 已读绑到正文摆到的那一轮；说完的时刻只认每回合自己的事实\n- Bot 未读改按真实发言判：说完的时刻取回合账，看过要对话真摆在眼前\n- Bot 说完一轮还没看时，头像右上角亮一颗点\n- 设置页按进来的地方定落点：项目里是项目设置，Bot 里只留系统设置\n- 项目头像一节补上内边距，选项不再贴卡片边、最后一排不被裁\n- 全览铺开的卡片从红绿灯那条下面起，不再压在左上角\n- revert(bot): 撤回新建 Bot 的超时核对和防重改动\n- revert(mac): 撤回输入法试装包的组字监听和鼠标分发改动\n- fix(mac): 安装前校验架构，阻止 Apple 芯片通过 Rosetta 启动误下的 Intel 版\n- fix(mac): 在输入法兼容试装包中按网页组字状态分发点击\n- fix(bot): 按请求号核对新建结果，防止重复提交和登出后重试\n- fix(web): 新建 Bot 等回包时可退出，超时重新核对列表",
-  "pub_date": "2026-12-19T02:47:51Z",
+  "version": "0.4.0",
+  "notes": "- chore(release): 版本号 0.4.0（mac、win）\n- 前端指纹不再把旧分块算进去：同一份源码在哪构建都是同一个编号\n- test-hub-web-pages：补上漏改的另一句断言\n- test-hub-web-pages：跟上提示页的新文案\n- Hub 设置的文案改成人话：缺界面时先说网页还打不开，按钮就叫「上传界面」\n- 会话的钥匙不进地址栏这一条提到代理最外层：点到、提交到用不了的服务时也先换道，不看服务在不在、代理回了什么\n- 会话的钥匙不再进地址栏：用 POST 开出来的页面扣下应答，到地址栏那条道上凭票来取；内嵌预览提交后改地址再刷新不丢登录\n- fix(server): 几条前置合在一起合得来才算解掉；排着的交接、旧提示、失去资格的标记一并收准（审查第 1 轮）\n- 删掉上一个提交误带的四个自指软链（mcp/mcp、server/server、shared/shared、web/web）\n- 预览装进 iframe 时也有自己的会话：认领后整帧走内容 token，刷新和跳转都不丢登录；经 Hub 的 205 不再报错\n- Hub：手机只给会核对编号的 Hub 发请求，旧 Hub 停下来说要升级\n- fix(server): 被前置挡住的下游不再每 200ms 空转重判\n- Hub：旧库升级时几个进程同时补列不再报错；绑成的那台已不在名单里就不自动打开\n- Hub：手机每一刻都认得出连着的是哪台电脑，旧 Hub 改绑后草稿不会带到另一台\n- fix(web): 验收台主按钮读取前后不再差 1px，几何夹具页恢复可滚\n- Hub：解绑留在原页，绑定码只认自己的结果，存不下的草稿和派活改动离开前先问\n- Hub 预览的部署：nginx 模板带上可选的预览段，文档改成照做的步骤和怎么确认通了\n- feat: 合代码撞冲突——前置合不到一起自动叫醒一条去解，和目标分支冲突只提醒、点了才解\n- 经 Hub 的预览入口：跟着 Hub 配没配预览域名出没，经 Hub 起的预览一律走代理\n- Hub：手机上发成了只扔发出去的那版草稿，不知道是哪台电脑之前不挂页面\n- Hub 网页切换：补浏览器回归 test:hub-machines-dom，同步 docs/hub.md\n- Hub 网页：页顶那句在宽屏上不折行，/hub 在手机宽度下横排导航，绑定卡的动作排成一行\n- test:hub-preview：经 Hub 预览的端到端回归和恶意本机用例\n- Hub 预览：独立的预览域名、自带机器标识的 token、经隧道的 WebSocket 和撤销\n- Hub：绑定卡逐台列、逐台解绑；不在线和被解绑时说清是哪台、给得出去处；用户名单列出每人的全部电脑\n- docs(hub)：手机端名下好几台电脑时怎么选、怎么换\n- Hub：手机上选哪台电脑、随时换，不在线和解绑时说清是哪台\n- Hub 网页：换一台电脑看时草稿不丢，离开就没了的东西先问一句\n- Hub 网页：状态栏最左边能换一台电脑看，标签页标题写明是哪台\n- Hub：手机上的列表、缓存、草稿按电脑分开",
+  "pub_date": "2026-12-22T16:07:50Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/noroot777/navi/releases/download/v0.3.12/Navi-0.3.12-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbVZsMUk3dmtGajBUZmZ6bDBuSHRoOFIrVFJ3WW9Qclg2UEt0eXVjTG9xOERWYzFOVWdNYzJudDFWVjNoVmJtdmt1SHJyd2tIY3dOekxlUWxjNllHR3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ4NDY3CWZpbGU6TmF2aS0wLjMuMTIteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xMgoyUWhvTVJJRVk3eWRpMmtla2xybjdmaTZHd3BTOVlZVWtOWHlCaDdUdDV2K1NpblR0bklWMGFBYnVKNzQ1c2c3ZWpnajVnb2ZxOThGTzF1ODM2c3JEdz09Cg=="
+      "url": "https://github.com/noroot777/navi/releases/download/v0.4.0/Navi-0.4.0-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbVZpdCtzZHl5NEtxTG9QSHFHUG12V29QLzc2dENGRzFKMkRZZktnNmVvZjB6TEh3UlBUOEpBV3BObTE0VjFXRjlQUm1xb0xqRjFjRzFmdDB5dDVMbUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1NjY4CWZpbGU6TmF2aS0wLjQuMC14NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKeUJEYjk5UXIxeW1EL1pHQlEwbUFodEJXL1lWY1hwUmtLelFoemVFaldkZ1NHRTM2SVJON1ZBVHVuMXNlY05ZaVM4d2tnMG5iNE5GY3dCTmg3Q284QlE9PQo="
     }
   },
   "navi": {
-    "commit": "02b8c5954ad41bb9fd9bea85add976b42f1ea429",
-    "sha256": "1a826845e91971d8dc257111fe600c1d6b929d2ad07eb24230a73a5c3b5de9d9",
-    "size": 39030529
+    "commit": "857f27bad7276cafdeace06ce2f702214a634dc4",
+    "sha256": "0b8165375623ab63070fbd688abbfe489327fc5ae744f267068847f34204836b",
+    "size": 39181691
   }
 }
