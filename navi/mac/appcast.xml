@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.4.3</title>
+        <pubDate>Wed, 23 Dec 2026 10:17:11 GMT</pubDate>
+        <sparkle:version>20261223.082502</sparkle:version>
+        <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>03ba7952a</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.4.3（mac、win）&lt;/li&gt;&lt;li&gt;fix(会话文件链接): 找上级目录不再按数量和字面猜，问过没有的不再一直查&lt;/li&gt;&lt;li&gt;fix(会话文件链接): 「文件都在 docs 下」之后写的相对路径也点得开&lt;/li&gt;&lt;li&gt;fix(冲突): 冲突旁的按钮「让它解」改叫「解决」&lt;/li&gt;&lt;li&gt;fix(文件面板): 开着文件时改字号，定位底色跟着那一行走&lt;/li&gt;&lt;li&gt;fix(文件面板): 搜索只给磁盘上真有的文件，刷新拿到此刻的样子，长行底色铺到行尾&lt;/li&gt;&lt;li&gt;fix(hub): 经 Hub 打开时网页带得上样式和图片、本机离线不再卡整页、工作区外的 .md 不画成链接&lt;/li&gt;&lt;li&gt;fix(文件面板): 搜内容的长行从词的开头截，不留半个单词&lt;/li&gt;&lt;li&gt;feat(文件面板): 加搜索，默认搜文件名，? 开头搜内容&lt;/li&gt;&lt;li&gt;fix(trace): 长参数收短后仍是完整 JSON，老记录里半截的命令也说得出开头&lt;/li&gt;&lt;li&gt;fix(外观): 大字号下 Git 分组头不再挤坏，设置没读到不让改，不是字体名的当场拦下&lt;/li&gt;&lt;li&gt;feat(hub): 只在那台电脑上有用的按钮经 Hub 时改成置灰，不再藏起来&lt;/li&gt;&lt;li&gt;feat(hub): 经 Hub 打开时，任务目录里的文件在手上这台设备看得到、存得下&lt;/li&gt;&lt;li&gt;feat(外观): 字号、界面字体、代码字体可以自己调&lt;/li&gt;&lt;li&gt;fix(hub): 经 Hub 打开时会话里的图重新看得见&lt;/li&gt;&lt;li&gt;fix(mac): 横扫后退/前进按审查意见补齐放大、修饰键、内嵌页、三指轻扫和一像素溢出&lt;/li&gt;&lt;li&gt;perf(mac): 安装前查「谁在用旧包」时一次查齐工作目录&lt;/li&gt;&lt;li&gt;mac 版：触摸板横扫后退/前进时画面不再整屏平移&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.4.3/Navi-0.4.3.dmg" length="78889533" type="application/octet-stream" sparkle:edSignature="9eJREUQiELTzUq56PUiBQMtiZS4QJE2wWlFxT6tUerRmMbIgSazUohwbFCXW558t66Y/SRlEuSkjdd03nHHuCQ=="></enclosure>
+      </item>
+    <item>
         <title>0.4.1</title>
         <pubDate>Wed, 23 Dec 2026 03:51:14 GMT</pubDate>
         <sparkle:version>20261223.014736</sparkle:version>
@@ -176,6 +186,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sk0pOdR+ssSPiCnS/w43taVLZ6TT/YZD8OBzN6n69ZrdNwTpfcZ/uAkxX3UQOzBnPcrIX5O2JTLicpsyaSkdDw==
-length: 51439
+edSignature: WcNcjmleXiLWdwgtwWJAvBBm/LfqUrhCHitSp+Kfp5KYRCf3AJkVdgQSpQ2GK5rxxw0DmSJtRIhMpdF3OhnsDQ==
+length: 54026
 -->
