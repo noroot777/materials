@@ -1,16 +1,16 @@
 {
-  "version": "0.4.0",
-  "notes": "- chore(release): 版本号 0.4.0（mac、win）\n- 前端指纹不再把旧分块算进去：同一份源码在哪构建都是同一个编号\n- test-hub-web-pages：补上漏改的另一句断言\n- test-hub-web-pages：跟上提示页的新文案\n- Hub 设置的文案改成人话：缺界面时先说网页还打不开，按钮就叫「上传界面」\n- 会话的钥匙不进地址栏这一条提到代理最外层：点到、提交到用不了的服务时也先换道，不看服务在不在、代理回了什么\n- 会话的钥匙不再进地址栏：用 POST 开出来的页面扣下应答，到地址栏那条道上凭票来取；内嵌预览提交后改地址再刷新不丢登录\n- fix(server): 几条前置合在一起合得来才算解掉；排着的交接、旧提示、失去资格的标记一并收准（审查第 1 轮）\n- 删掉上一个提交误带的四个自指软链（mcp/mcp、server/server、shared/shared、web/web）\n- 预览装进 iframe 时也有自己的会话：认领后整帧走内容 token，刷新和跳转都不丢登录；经 Hub 的 205 不再报错\n- Hub：手机只给会核对编号的 Hub 发请求，旧 Hub 停下来说要升级\n- fix(server): 被前置挡住的下游不再每 200ms 空转重判\n- Hub：旧库升级时几个进程同时补列不再报错；绑成的那台已不在名单里就不自动打开\n- Hub：手机每一刻都认得出连着的是哪台电脑，旧 Hub 改绑后草稿不会带到另一台\n- fix(web): 验收台主按钮读取前后不再差 1px，几何夹具页恢复可滚\n- Hub：解绑留在原页，绑定码只认自己的结果，存不下的草稿和派活改动离开前先问\n- Hub 预览的部署：nginx 模板带上可选的预览段，文档改成照做的步骤和怎么确认通了\n- feat: 合代码撞冲突——前置合不到一起自动叫醒一条去解，和目标分支冲突只提醒、点了才解\n- 经 Hub 的预览入口：跟着 Hub 配没配预览域名出没，经 Hub 起的预览一律走代理\n- Hub：手机上发成了只扔发出去的那版草稿，不知道是哪台电脑之前不挂页面\n- Hub 网页切换：补浏览器回归 test:hub-machines-dom，同步 docs/hub.md\n- Hub 网页：页顶那句在宽屏上不折行，/hub 在手机宽度下横排导航，绑定卡的动作排成一行\n- test:hub-preview：经 Hub 预览的端到端回归和恶意本机用例\n- Hub 预览：独立的预览域名、自带机器标识的 token、经隧道的 WebSocket 和撤销\n- Hub：绑定卡逐台列、逐台解绑；不在线和被解绑时说清是哪台、给得出去处；用户名单列出每人的全部电脑\n- docs(hub)：手机端名下好几台电脑时怎么选、怎么换\n- Hub：手机上选哪台电脑、随时换，不在线和解绑时说清是哪台\n- Hub 网页：换一台电脑看时草稿不丢，离开就没了的东西先问一句\n- Hub 网页：状态栏最左边能换一台电脑看，标签页标题写明是哪台\n- Hub：手机上的列表、缓存、草稿按电脑分开",
-  "pub_date": "2026-12-22T16:07:50Z",
+  "version": "0.4.1",
+  "notes": "- chore(release): 版本号 0.4.1（mac、win）\n- fix(首启向导): 注册智能体改成一家一行，提示不再盖住「下一步」\n- fix(win): 停止和收尾同时用 Job 圈时等同一次建圈、下同一刀\n- fix(win): 服务一时卡住不再把窗口打回「正在启动」；回合收尾不堵服务；更新连不上时重试并给出路\n- 发版配置清单补上 NAVI_WEB_RELEASE_SIGNING_KEY，写明没装 gh 时怎么放\n- agy 的只读范围按进程实际拿到的整份环境算，不再只看本轮增量\n- agy 有操作被拒的一轮，按主对话的步骤判断停没停，不再从正文怎么来的推断\n- agy 当 Bot：可写范围、MCP 和配置都在起跑时封死，被拒中断不再当成答完\n- Bot 可以用 agy：接上只读沙箱",
+  "pub_date": "2026-12-23T03:51:36Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/noroot777/navi/releases/download/v0.4.0/Navi-0.4.0-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbVZpdCtzZHl5NEtxTG9QSHFHUG12V29QLzc2dENGRzFKMkRZZktnNmVvZjB6TEh3UlBUOEpBV3BObTE0VjFXRjlQUm1xb0xqRjFjRzFmdDB5dDVMbUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTU1NjY4CWZpbGU6TmF2aS0wLjQuMC14NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjAKeUJEYjk5UXIxeW1EL1pHQlEwbUFodEJXL1lWY1hwUmtLelFoemVFaldkZ1NHRTM2SVJON1ZBVHVuMXNlY05ZaVM4d2tnMG5iNE5GY3dCTmg3Q284QlE9PQo="
+      "url": "https://github.com/noroot777/navi/releases/download/v0.4.1/Navi-0.4.1-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbVlMYlBXNEN2QWtnaDRYek83SStKTkZZUmo3czYxMTV1dkRUSlJDMzF4ZEtHV2U2SEkvczc0b0ZzV1M2Q3ZLNFZJZnVqdGhCVHd1TENMR0JkZ1VvcndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk3ODkzCWZpbGU6TmF2aS0wLjQuMS14NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjEKYU5QcEw1WW1DYmJTbFYwSS9QdFI1UHJOTS9zZ21nZDZKQldJNGppZHBHeHNSNXNCMlhFZXJKeE94NTVqNTU3OVkxV1pBbXJSQjNuQ3dEaG1CQnF6REE9PQo="
     }
   },
   "navi": {
-    "commit": "857f27bad7276cafdeace06ce2f702214a634dc4",
-    "sha256": "0b8165375623ab63070fbd688abbfe489327fc5ae744f267068847f34204836b",
-    "size": 39181691
+    "commit": "cff4c6ff73acf3599fc1c32a995ab43496482bf7",
+    "sha256": "e9de1fda2ee1c3abcfdfde05942ba7282101a8f415888f899a0ebae66a2c858d",
+    "size": 39175965
   }
 }
