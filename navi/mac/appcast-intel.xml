@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.4.1</title>
+        <pubDate>Wed, 23 Dec 2026 03:51:30 GMT</pubDate>
+        <sparkle:version>20261223.014736</sparkle:version>
+        <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>cff4c6ff7</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.4.1（mac、win）&lt;/li&gt;&lt;li&gt;fix(首启向导): 注册智能体改成一家一行，提示不再盖住「下一步」&lt;/li&gt;&lt;li&gt;fix(win): 停止和收尾同时用 Job 圈时等同一次建圈、下同一刀&lt;/li&gt;&lt;li&gt;fix(win): 服务一时卡住不再把窗口打回「正在启动」；回合收尾不堵服务；更新连不上时重试并给出路&lt;/li&gt;&lt;li&gt;发版配置清单补上 NAVI_WEB_RELEASE_SIGNING_KEY，写明没装 gh 时怎么放&lt;/li&gt;&lt;li&gt;agy 的只读范围按进程实际拿到的整份环境算，不再只看本轮增量&lt;/li&gt;&lt;li&gt;agy 有操作被拒的一轮，按主对话的步骤判断停没停，不再从正文怎么来的推断&lt;/li&gt;&lt;li&gt;agy 当 Bot：可写范围、MCP 和配置都在起跑时封死，被拒中断不再当成答完&lt;/li&gt;&lt;li&gt;Bot 可以用 agy：接上只读沙箱&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.4.1/Navi-0.4.1-intel.dmg" length="80849136" type="application/octet-stream" sparkle:edSignature="ZpDgl73w15bV+3fpIh8ThJQpAuJHAHpBHZ7Ugsh9FLDPDsdFYYnJYVHPvWb+wmavcTsamyS9oPbLWIR1AL0CCQ=="></enclosure>
+      </item>
+    <item>
         <title>0.4.0</title>
         <pubDate>Tue, 22 Dec 2026 16:07:45 GMT</pubDate>
         <sparkle:version>20261222.132105</sparkle:version>
@@ -126,6 +136,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: N9pBsw2tA+klUA9DKTQvvzrkmOaHb7pDQQDvIMyiGYqXEzQG+k27S5OkesFhmC3mUXOL4hm/FKgVNylqcKBgCw==
-length: 40138
+edSignature: lqMux+JhWCKPlxqomlzOZYo2J0tpXxnWRSJBgXfWrea7l30WgA8mTiHReEAPC+PTR4X/fYEPdZQEpJZnrw1HCQ==
+length: 41774
 -->
