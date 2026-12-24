@@ -1,16 +1,16 @@
 {
-  "version": "0.4.3",
-  "notes": "- chore(release): 版本号 0.4.3（mac、win）\n- fix(会话文件链接): 找上级目录不再按数量和字面猜，问过没有的不再一直查\n- fix(会话文件链接): 「文件都在 docs 下」之后写的相对路径也点得开\n- fix(冲突): 冲突旁的按钮「让它解」改叫「解决」\n- fix(文件面板): 开着文件时改字号，定位底色跟着那一行走\n- fix(文件面板): 搜索只给磁盘上真有的文件，刷新拿到此刻的样子，长行底色铺到行尾\n- fix(hub): 经 Hub 打开时网页带得上样式和图片、本机离线不再卡整页、工作区外的 .md 不画成链接\n- fix(文件面板): 搜内容的长行从词的开头截，不留半个单词\n- feat(文件面板): 加搜索，默认搜文件名，? 开头搜内容\n- fix(trace): 长参数收短后仍是完整 JSON，老记录里半截的命令也说得出开头\n- fix(外观): 大字号下 Git 分组头不再挤坏，设置没读到不让改，不是字体名的当场拦下\n- feat(hub): 只在那台电脑上有用的按钮经 Hub 时改成置灰，不再藏起来\n- feat(hub): 经 Hub 打开时，任务目录里的文件在手上这台设备看得到、存得下\n- feat(外观): 字号、界面字体、代码字体可以自己调\n- fix(hub): 经 Hub 打开时会话里的图重新看得见\n- fix(mac): 横扫后退/前进按审查意见补齐放大、修饰键、内嵌页、三指轻扫和一像素溢出\n- perf(mac): 安装前查「谁在用旧包」时一次查齐工作目录\n- mac 版：触摸板横扫后退/前进时画面不再整屏平移",
-  "pub_date": "2026-12-23T10:17:39Z",
+  "version": "0.4.6",
+  "notes": "- chore(release): 版本号 0.4.6（mac、win）\n- fix(duet): 自己接着谈的那一轮从占住回合起就停得了；停了不再被失败盖掉\n- fix(mac): 旧录屏授权没清掉时说出来，再点会重新清\n- test(mac): Sparkle 更新测试跟上不带构建号的安装包名\n- fix(mac): 录屏授权跨版本有效；旧版留下的失效授权点「允许实时画面」就能换掉\n- fix(duet): 重启打断的那句话，有着落之前一直有人管\n- fix(mac): 横扫箭头认准当前正文，正文再窄也不退到侧栏上；列表铺开时改贴列表的边\n- fix(随手记): 交出去的改动只有一个出口，就是对过账的那一份；标题、列表、网址也算进对账\n- mac 版：横扫后退/前进的箭头贴着正文的边滑出来，不再盖在两侧的栏上\n- refactor(duet): 没送到的话在这一轮里接着送；一轮收了，谁也不再把讨论叫起来\n- fix(随手记): 改选中的内容，改完重新解析对账才落笔；输入法替换一次撤销就回来\n- refactor(duet): 欠着的那句什么时候再送，跟它自己记在一起，动手送之前就排好\n- fix(duet): 说不清收没收到的不再自动重问；确证没送到的连上之后自己送到\n- fix(duet): 补谈占到回合之后按此刻的事实重认一次，叠在一起的巡检不再把谈过没成的又起一遍\n- fix(随手记): 选中一段再改，没选中的一个字不丢；从右往左的字往哪边写由浏览器排出来\n- fix(duet): 开机补谈默认都还欠着，只记交代过的，中途哪一步出错都不会没人管\n- fix(delivery): 停没停、清哪句、写没写成都在动手的那一刻按身份再认一次\n- fix(duet): 收场每次重试都照最新的停法落；补谈的登记等真的开工才销\n- fix(随手记): 选中的就是接下来要改的那一段；长笔记点一下不卡；从右往左的字光标画在点的那边\n- fix(delivery): 停到哪儿、收没收到都记成持久事实：重启、收口途中、写盘失败都不改口\n- fix(duet): 停没停、轮没轮到、是哪一场，都落在讨论自己的状态上，不再只在起 CLI 时问\n- refactor(随手记): 鼠标从不换界面，动了键盘才换；原文位置取自分词器的记号流\n- fix(随手记): 字的原文位置在解析时就记下，双击选的就是点的那个词，长段落切走不跳\n- fix(team): 停没停、还送不送只认事实，说明写不成不改变结局；停止全组把等着重投的那几句也了结\n- fix(随手记): 点哪个字就从哪儿接着改，那一行原地不动；拖选能直接复制，不再一松手就进编辑\n- fix(delivery): 收下的话还没送到就出错，一律留着重投，只有确知再送也没用的才了结\n- fix(duet): 讨论停下来记的是停的那一下，暂停之后从停下处接着谈\n- fix(裁定): 转出的独立任务由接手的智能体照内容起名，不再挂着「原任务 · 承接第 N 轮审查的越界意见」\n- fix(裁定): 转出失败回滚时照旧广播一声；三条走转出的回归按住真起跑\n- fix(duet): 闸口意见只认讨论者的回执才算谈过；点了之后才按的暂停不再被抹掉",
+  "pub_date": "2026-12-24T09:33:57Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/noroot777/navi/releases/download/v0.4.3/Navi-0.4.3-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbWNLS1ZFNk9iNGtTa3prUDFjQXFkNTAwcldsa2plR2IyVzVUeGNTakgzeDFyV2hBdGZzbVJKYnMyWmNNcmZOTWxkYThkcFFpWG1RT3hEOHQ3bFgwNlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDIxMDU2CWZpbGU6TmF2aS0wLjQuMy14NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjMKeWlxMXE4Sk1tcU9OV0pPQURoUDlMdWNabGxYcUlaNnhvNm9YNTRsMVdzcms0TERpajFjaVBMcVNQR08vNHpOdk52REN4amNUSWp1dm96RUJIYUI1Q2c9PQo="
+      "url": "https://github.com/noroot777/navi/releases/download/v0.4.6/Navi-0.4.6-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbVVsQzBld1c5VTkxYXZ4WFFBYVVUNWE5RDhzekNtclFRUThTMUlWM1NlZjZJWlRyNVBXOTh5RUNPL2RadlJjSmJkSmJUY1EyT2pLanlnL29TUm9uM2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA0ODMzCWZpbGU6TmF2aS0wLjQuNi14NjQtc2V0dXAuZXhlCXZlcnNpb246MC40LjYKc3lyOEZ2R2FuWCtwQUJhN2RXYW5aTTQxQmVRWnZEUVZBVTZqZTZBaE9YU3lrZVc5cUY5UkVFQUNKUnNsVzNPbHROY2tDbFJTcTRxZzZmNWM2UFF6QUE9PQo="
     }
   },
   "navi": {
-    "commit": "03ba7952addb5a59d752620a7291b2b6dd4712c2",
-    "sha256": "5895c29ca72b6e26c6ebf4119fa567ad8e2459a1744148bb2e71c5a19d076257",
-    "size": 39195195
+    "commit": "0ba4ed5c44a0eb729a88bbf3bba741fbdc229372",
+    "sha256": "ba342915b7fe57a955f28c0ac5cc6a94a182e39513ff8aa16dda406c936a29bc",
+    "size": 39228472
   }
 }
