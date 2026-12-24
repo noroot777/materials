@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.4.6</title>
+        <pubDate>Thu, 24 Dec 2026 09:33:50 GMT</pubDate>
+        <sparkle:version>20261224.090450</sparkle:version>
+        <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>0ba4ed5c4</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.4.6（mac、win）&lt;/li&gt;&lt;li&gt;fix(duet): 自己接着谈的那一轮从占住回合起就停得了；停了不再被失败盖掉&lt;/li&gt;&lt;li&gt;fix(mac): 旧录屏授权没清掉时说出来，再点会重新清&lt;/li&gt;&lt;li&gt;test(mac): Sparkle 更新测试跟上不带构建号的安装包名&lt;/li&gt;&lt;li&gt;fix(mac): 录屏授权跨版本有效；旧版留下的失效授权点「允许实时画面」就能换掉&lt;/li&gt;&lt;li&gt;fix(duet): 重启打断的那句话，有着落之前一直有人管&lt;/li&gt;&lt;li&gt;fix(mac): 横扫箭头认准当前正文，正文再窄也不退到侧栏上；列表铺开时改贴列表的边&lt;/li&gt;&lt;li&gt;fix(随手记): 交出去的改动只有一个出口，就是对过账的那一份；标题、列表、网址也算进对账&lt;/li&gt;&lt;li&gt;mac 版：横扫后退/前进的箭头贴着正文的边滑出来，不再盖在两侧的栏上&lt;/li&gt;&lt;li&gt;refactor(duet): 没送到的话在这一轮里接着送；一轮收了，谁也不再把讨论叫起来&lt;/li&gt;&lt;li&gt;fix(随手记): 改选中的内容，改完重新解析对账才落笔；输入法替换一次撤销就回来&lt;/li&gt;&lt;li&gt;refactor(duet): 欠着的那句什么时候再送，跟它自己记在一起，动手送之前就排好&lt;/li&gt;&lt;li&gt;fix(duet): 说不清收没收到的不再自动重问；确证没送到的连上之后自己送到&lt;/li&gt;&lt;li&gt;fix(duet): 补谈占到回合之后按此刻的事实重认一次，叠在一起的巡检不再把谈过没成的又起一遍&lt;/li&gt;&lt;li&gt;fix(随手记): 选中一段再改，没选中的一个字不丢；从右往左的字往哪边写由浏览器排出来&lt;/li&gt;&lt;li&gt;fix(duet): 开机补谈默认都还欠着，只记交代过的，中途哪一步出错都不会没人管&lt;/li&gt;&lt;li&gt;fix(delivery): 停没停、清哪句、写没写成都在动手的那一刻按身份再认一次&lt;/li&gt;&lt;li&gt;fix(duet): 收场每次重试都照最新的停法落；补谈的登记等真的开工才销&lt;/li&gt;&lt;li&gt;fix(随手记): 选中的就是接下来要改的那一段；长笔记点一下不卡；从右往左的字光标画在点的那边&lt;/li&gt;&lt;li&gt;fix(delivery): 停到哪儿、收没收到都记成持久事实：重启、收口途中、写盘失败都不改口&lt;/li&gt;&lt;li&gt;fix(duet): 停没停、轮没轮到、是哪一场，都落在讨论自己的状态上，不再只在起 CLI 时问&lt;/li&gt;&lt;li&gt;refactor(随手记): 鼠标从不换界面，动了键盘才换；原文位置取自分词器的记号流&lt;/li&gt;&lt;li&gt;fix(随手记): 字的原文位置在解析时就记下，双击选的就是点的那个词，长段落切走不跳&lt;/li&gt;&lt;li&gt;fix(team): 停没停、还送不送只认事实，说明写不成不改变结局；停止全组把等着重投的那几句也了结&lt;/li&gt;&lt;li&gt;fix(随手记): 点哪个字就从哪儿接着改，那一行原地不动；拖选能直接复制，不再一松手就进编辑&lt;/li&gt;&lt;li&gt;fix(delivery): 收下的话还没送到就出错，一律留着重投，只有确知再送也没用的才了结&lt;/li&gt;&lt;li&gt;fix(duet): 讨论停下来记的是停的那一下，暂停之后从停下处接着谈&lt;/li&gt;&lt;li&gt;fix(裁定): 转出的独立任务由接手的智能体照内容起名，不再挂着「原任务 · 承接第 N 轮审查的越界意见」&lt;/li&gt;&lt;li&gt;fix(裁定): 转出失败回滚时照旧广播一声；三条走转出的回归按住真起跑&lt;/li&gt;&lt;li&gt;fix(duet): 闸口意见只认讨论者的回执才算谈过；点了之后才按的暂停不再被抹掉&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.4.6/Navi-0.4.6-intel.dmg" length="80999773" type="application/octet-stream" sparkle:edSignature="HNsb8JjVxCtbubJvGfyntqAZ8++yylXr/OB9eCXMFpVl+ZTkXpK5B78fJ8pl8QOeh/1zeuWB1TyZfxVDij5LBQ=="></enclosure>
+      </item>
+    <item>
         <title>0.4.3</title>
         <pubDate>Wed, 23 Dec 2026 10:17:32 GMT</pubDate>
         <sparkle:version>20261223.082502</sparkle:version>
@@ -146,6 +156,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yU56wkpearvYUAAsnEgtYDc4u9I8mEg8Kr79KdaQv1CKavHPWaJmy/bnglCsqp2jKeITpGSfD08xUWJ32rv0Bg==
-length: 44367
+edSignature: peVww5aBl/uIqlayq7DZtvutbyZi5mFnoIegRtZnynB45TbsRH6hhA7A0xtA4gK24fJDBM/OdAvcqm9mEbW5DA==
+length: 48796
 -->
