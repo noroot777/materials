@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.5.0</title>
+        <pubDate>Wed, 30 Dec 2026 02:56:59 GMT</pubDate>
+        <sparkle:version>20261230.020831</sparkle:version>
+        <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>6b4fbeae4</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.5.0（mac、win）&lt;/li&gt;&lt;li&gt;fix(antigravity): require strict num_turns===1 for result.usage fallback and isolate main timing&lt;/li&gt;&lt;li&gt;feat(antigravity): parse stream-json token usage, output speed, and context watermark&lt;/li&gt;&lt;li&gt;fix(任务快照): 后台版本把任务行自己的那几列也算进去，迟到的旧快照盖不掉新的冲突标记&lt;/li&gt;&lt;li&gt;fix(冲突标记): 「解决」和审查、讨论、请顾问两头互斥；此刻归谁由服务端投影，验收台照它收起冲突&lt;/li&gt;&lt;li&gt;fix(冲突标记): 审查、讨论、顾问还没说完时不标「有冲突」，也不接「解决」，说完还冲突着再回来&lt;/li&gt;&lt;li&gt;fix(artifacts): 网页引用的文件不按扩展名挑，存不下的写明没存全；接力打包时清单和副本取同一刻的&lt;/li&gt;&lt;li&gt;refactor(artifacts): 存成品只从一个入口取引用文件，Bot 的只收它自己目录里的；链接和行内代码分开记指向；工作区里的、外面的、navi 自己的记录各放一层&lt;/li&gt;&lt;li&gt;fix(顾问): 选没选只认点了第几项，不从答复的字里认；锁被别的事占着时等它，不拿去叫醒执行者&lt;/li&gt;&lt;li&gt;refactor(artifacts): 存成品时就记下文档里每一处写的是存下的哪个文件，打开时照表换，不再认路径&lt;/li&gt;&lt;li&gt;fix(顾问): 选了第几个认编号不认文字；只记决定时占着回合锁；有没有叫醒执行者单独记一列&lt;/li&gt;&lt;li&gt;refactor(artifacts): 成品文档里的路径只在它那一份里找；每一版存进新目录、存完整才换；入口相同、配图不同的算两份&lt;/li&gt;&lt;li&gt;feat(顾问): 选了到此为止只记下决定，不再叫醒执行者回一句&lt;/li&gt;&lt;li&gt;fix(artifacts): 同一个人交的两份同样内容各算各的；接力时成品有总量上限，不拖垮整次接力&lt;/li&gt;&lt;li&gt;test(artifacts): 面板、查看器和接力的用例跟上成品的新地址&lt;/li&gt;&lt;li&gt;refactor(artifacts): 成品交出来就定下地址并存一份，以后只认它；不再推断合并后的那份在哪&lt;/li&gt;&lt;li&gt;test(顾问): 选项进场动画停稳后再量水印的位置&lt;/li&gt;&lt;li&gt;ui(顾问): 选项选中、指到时用同色的底，淡底上看得出选了哪一行&lt;/li&gt;&lt;li&gt;ui(顾问): 执行器水印只铺在打字的那一块；顾问说的话带上标记，它摆的选项垫一层淡底&lt;/li&gt;&lt;li&gt;fix(stop): 停止先认下哪一轮再写状态，起跑途中按停不再谎报停下&lt;/li&gt;&lt;li&gt;fix(artifacts): 清掉工作区后说不准的一律标已不在；清单不再被之前的旧图盖住；空清单也算交过&lt;/li&gt;&lt;li&gt;fix(review): 顾问停没停在收尾时一次定死，之后的停止如实答停不住&lt;/li&gt;&lt;li&gt;fix(review): 顾问停没停由收尾的那一方交进来，说不清停没停的不照卷子往下走&lt;/li&gt;&lt;li&gt;fix(review): 顾问的答复、发言、推翻都按点名的那一次认，不再靠任务上最新的题、时刻或排在最后&lt;/li&gt;&lt;li&gt;feat(web): 顾问的界面：设置、会话气泡、替你定与推翻、要你拍板的选项、手动请它看方向&lt;/li&gt;&lt;li&gt;fix(review): 预约记下自己是什么时候挂上的，到此为止按它认旧预约&lt;/li&gt;&lt;li&gt;fix(review): 自动复审开始前先看用户的最新决定，选了到此为止就不审&lt;/li&gt;&lt;li&gt;feat(artifacts): 交了清单就以清单为准，之后新给的照旧收；用户定下的口径写进文件开头&lt;/li&gt;&lt;li&gt;fix(artifacts): 成员清掉工作区后看它合进的那个分支；同一张图只列一次；截图不再认成生成的图&lt;/li&gt;&lt;li&gt;fix(review): 顾问的题、提问、定它的那句话按身份对上，不再按文字或「最近一条」认&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.5.0/Navi-0.5.0.dmg" length="79113710" type="application/octet-stream" sparkle:edSignature="WNXGehSmJHUzSBQe/RLW+l+HbwO/8RL3e8KLUgTnfG4RzoTMRcxQFC4PpAAhu66nS4Q0VgQ8W7WPiWsUID/iAQ=="></enclosure>
+      </item>
+    <item>
         <title>0.4.6</title>
         <pubDate>Thu, 24 Dec 2026 09:33:32 GMT</pubDate>
         <sparkle:version>20261224.090450</sparkle:version>
@@ -196,6 +206,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FBSBVP6qisI5JzVW46eI55VIkIILFJBWV7uPA758NAczB0dsidmhAnvIEt21yj3H8PrByruRA+xfnXTP05dxCQ==
-length: 58449
+edSignature: 3OOjWxAC8TvRHEJ/2kabe4f6tKJ0192QpkK6Y16eiFdc1pqYR2LABQOdUloJQizIZjLCsKbVYplVVCB+WF5fAg==
+length: 63113
 -->
