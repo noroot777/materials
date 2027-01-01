@@ -1,16 +1,16 @@
 {
-  "version": "0.5.0",
-  "notes": "- chore(release): 版本号 0.5.0（mac、win）\n- fix(antigravity): require strict num_turns===1 for result.usage fallback and isolate main timing\n- feat(antigravity): parse stream-json token usage, output speed, and context watermark\n- fix(任务快照): 后台版本把任务行自己的那几列也算进去，迟到的旧快照盖不掉新的冲突标记\n- fix(冲突标记): 「解决」和审查、讨论、请顾问两头互斥；此刻归谁由服务端投影，验收台照它收起冲突\n- fix(冲突标记): 审查、讨论、顾问还没说完时不标「有冲突」，也不接「解决」，说完还冲突着再回来\n- fix(artifacts): 网页引用的文件不按扩展名挑，存不下的写明没存全；接力打包时清单和副本取同一刻的\n- refactor(artifacts): 存成品只从一个入口取引用文件，Bot 的只收它自己目录里的；链接和行内代码分开记指向；工作区里的、外面的、navi 自己的记录各放一层\n- fix(顾问): 选没选只认点了第几项，不从答复的字里认；锁被别的事占着时等它，不拿去叫醒执行者\n- refactor(artifacts): 存成品时就记下文档里每一处写的是存下的哪个文件，打开时照表换，不再认路径\n- fix(顾问): 选了第几个认编号不认文字；只记决定时占着回合锁；有没有叫醒执行者单独记一列\n- refactor(artifacts): 成品文档里的路径只在它那一份里找；每一版存进新目录、存完整才换；入口相同、配图不同的算两份\n- feat(顾问): 选了到此为止只记下决定，不再叫醒执行者回一句\n- fix(artifacts): 同一个人交的两份同样内容各算各的；接力时成品有总量上限，不拖垮整次接力\n- test(artifacts): 面板、查看器和接力的用例跟上成品的新地址\n- refactor(artifacts): 成品交出来就定下地址并存一份，以后只认它；不再推断合并后的那份在哪\n- test(顾问): 选项进场动画停稳后再量水印的位置\n- ui(顾问): 选项选中、指到时用同色的底，淡底上看得出选了哪一行\n- ui(顾问): 执行器水印只铺在打字的那一块；顾问说的话带上标记，它摆的选项垫一层淡底\n- fix(stop): 停止先认下哪一轮再写状态，起跑途中按停不再谎报停下\n- fix(artifacts): 清掉工作区后说不准的一律标已不在；清单不再被之前的旧图盖住；空清单也算交过\n- fix(review): 顾问停没停在收尾时一次定死，之后的停止如实答停不住\n- fix(review): 顾问停没停由收尾的那一方交进来，说不清停没停的不照卷子往下走\n- fix(review): 顾问的答复、发言、推翻都按点名的那一次认，不再靠任务上最新的题、时刻或排在最后\n- feat(web): 顾问的界面：设置、会话气泡、替你定与推翻、要你拍板的选项、手动请它看方向\n- fix(review): 预约记下自己是什么时候挂上的，到此为止按它认旧预约\n- fix(review): 自动复审开始前先看用户的最新决定，选了到此为止就不审\n- feat(artifacts): 交了清单就以清单为准，之后新给的照旧收；用户定下的口径写进文件开头\n- fix(artifacts): 成员清掉工作区后看它合进的那个分支；同一张图只列一次；截图不再认成生成的图\n- fix(review): 顾问的题、提问、定它的那句话按身份对上，不再按文字或「最近一条」认",
-  "pub_date": "2026-12-30T02:57:20Z",
+  "version": "0.5.1",
+  "notes": "- chore(release): 版本号 0.5.1（mac、win）\n- chore(release): 手机版本号 0.5.1\n- refactor(push): Bot 通知的先后、看没看过都认回合身份，不再拿时刻比\n- fix(push): 复述声明按记录号认先后，时钟往回跳也不漏弹\n- fix(push): Bot 在等用户回应时一定弹；看过了、Bot 删了，排在 Hub 的通知撤回来\n- test(web): Bot 的通知落地换成对话页；设置里那句说明带上 Bot\n- docs: Bot 说完了的通知写进 bots、hub 和隐私说明\n- test(push): Bot 说完了一路到手机，直接发和经中转各走一遍\n- feat(push): Bot 说完了弹系统通知，点开进它的对话\n- fix(ios): 话里提到的任务没了就点不动；换了账号不带旧的已读\n- fix(ios): 刚连上时 Bot 的脸不用等下一轮列表；README 补上 Bot\n- test(ios): Bot 的脸也走头像那本图册\n- feat(ios): 抽屉里能打开 Bot，跟它对话、看它派出去的任务\n- feat(ios): Bot 的规则：名单和两颗点、头像、会话里它特有的几行、点名派活\n- feat(server): 会话正文可以只读新长出来的那截\n- fix(ios): 步骤列表滚远再回来还停在原来那一步\n- fix(ios): 开着的步骤忙着的时候又变了也接着跟，只改了结论的正文也重读\n- fix(server): 执行过程分几条线程算，点开一步只认是不是同一条记录\n- fix(shared): 正文里有链接定义也走近路，执行过程的每一步记着出自哪条记录\n- fix(push): 作废不会丢，也不会晚到伤着新登记\n- fix(ios): 点开的系统记录在前面的话变长后不再自己收回\n- fix(server): 构建出来的线程沿用主进程的启动参数\n- docs: 推送中转——部署步骤、谁看得到什么、中转存什么，附 nginx 模板\n- feat(ios): 通知内容在手机上解密；Hub 没有密钥时经推送中转登记\n- fix(ios): 头像图跟着连接走，断开后不再拉不再存；同一网址换账号不串图\n- fix(ios): 收起再点开不接上一次的页，哪一行里面变了都跟上\n- fix(server): 执行过程在自己的线程里算，长段落夹着上千步也只解析几遍\n- feat(ios): 大字号下项目名写全；README 补上新文件\n- feat(web): 手机通知缺省经推送中转发，自己的密钥收进「更多」；能替别的 Hub 转发\n- feat(hub): 推送中转——没有苹果密钥的 Hub 也能给 iPhone 发通知，内容端到端加密",
+  "pub_date": "2027-01-01T05:38:44Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/noroot777/navi/releases/download/v0.5.0/Navi-0.5.0-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbVE4ZS96U1ZabVdhSEJKZVlSaU5aK21DR2NFOVhFYjFuWjNtMTJIb00rMW54Tko5RkJyTEZsa2xBajJ6bVRhNFRYR1RxdzNEK3BSRVNiTlV3ZVhna1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk5NDM4CWZpbGU6TmF2aS0wLjUuMC14NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjAKVVpCOENGWWVYd0J4bGVPSG1YNmMrVFdid2MrWk9tYzFZM0hUQjdTeWRIdmVQdjYzaHM3T1hRUjBEcVlSdG00QzRrVEh0M0Q2OFJKWktIdlNqQXZmQlE9PQo="
+      "url": "https://github.com/noroot777/navi/releases/download/v0.5.1/Navi-0.5.1-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQWMzQTFiQ1YzbWVnVU9JcE5qL1RzQUVudVA5N0dXQm0xMmRBYUhMeWw5WjU2UlBNdHFxVHR2WFUzekEvSHJEOGVuc0lYUnhPd1pTYkxwRk1zS1o5VloxaU1vZ1ZRUEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzgxOTIyCWZpbGU6TmF2aS0wLjUuMS14NjQtc2V0dXAuZXhlCXZlcnNpb246MC41LjEKQzFmbFFnRTlBWGRlOFRMUHp6OWdoQ1l3T3NZT1VPNTIzSmt6TXlURmYxbHRhdXE4dEUyTkJWalVOL21LOG1NREpRUlRUVGlCMStjdVdBcHlVQURwQWc9PQo="
     }
   },
   "navi": {
-    "commit": "6b4fbeae4a9c0925b609fb5757d8960fbb9586a7",
-    "sha256": "a264700fc84355b1ecaf7602b3d9eb7d098ad355705102e967c1da5211a2edb4",
-    "size": 39337234
+    "commit": "eff4cb48fdda99143aa3368da4f9e186759d373b",
+    "sha256": "936784f847aeb46634bb90f47312ff93362e38b0c691f0d1a30a8a9cc01bcb97",
+    "size": 39504787
   }
 }
