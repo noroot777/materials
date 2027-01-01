@@ -5,6 +5,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Navi for macOS</title>
     <link>https://github.com/noroot777/navi</link>
     <item>
+        <title>0.5.1</title>
+        <pubDate>Fri, 01 Jan 2027 05:38:22 GMT</pubDate>
+        <sparkle:version>20270101.051418</sparkle:version>
+        <sparkle:shortVersionString>0.5.1</sparkle:shortVersionString>
+        <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+        <navi:commit>eff4cb48f</navi:commit>
+        <description>&lt;ul&gt;&lt;li&gt;chore(release): 版本号 0.5.1（mac、win）&lt;/li&gt;&lt;li&gt;chore(release): 手机版本号 0.5.1&lt;/li&gt;&lt;li&gt;refactor(push): Bot 通知的先后、看没看过都认回合身份，不再拿时刻比&lt;/li&gt;&lt;li&gt;fix(push): 复述声明按记录号认先后，时钟往回跳也不漏弹&lt;/li&gt;&lt;li&gt;fix(push): Bot 在等用户回应时一定弹；看过了、Bot 删了，排在 Hub 的通知撤回来&lt;/li&gt;&lt;li&gt;test(web): Bot 的通知落地换成对话页；设置里那句说明带上 Bot&lt;/li&gt;&lt;li&gt;docs: Bot 说完了的通知写进 bots、hub 和隐私说明&lt;/li&gt;&lt;li&gt;test(push): Bot 说完了一路到手机，直接发和经中转各走一遍&lt;/li&gt;&lt;li&gt;feat(push): Bot 说完了弹系统通知，点开进它的对话&lt;/li&gt;&lt;li&gt;fix(ios): 话里提到的任务没了就点不动；换了账号不带旧的已读&lt;/li&gt;&lt;li&gt;fix(ios): 刚连上时 Bot 的脸不用等下一轮列表；README 补上 Bot&lt;/li&gt;&lt;li&gt;test(ios): Bot 的脸也走头像那本图册&lt;/li&gt;&lt;li&gt;feat(ios): 抽屉里能打开 Bot，跟它对话、看它派出去的任务&lt;/li&gt;&lt;li&gt;feat(ios): Bot 的规则：名单和两颗点、头像、会话里它特有的几行、点名派活&lt;/li&gt;&lt;li&gt;feat(server): 会话正文可以只读新长出来的那截&lt;/li&gt;&lt;li&gt;fix(ios): 步骤列表滚远再回来还停在原来那一步&lt;/li&gt;&lt;li&gt;fix(ios): 开着的步骤忙着的时候又变了也接着跟，只改了结论的正文也重读&lt;/li&gt;&lt;li&gt;fix(server): 执行过程分几条线程算，点开一步只认是不是同一条记录&lt;/li&gt;&lt;li&gt;fix(shared): 正文里有链接定义也走近路，执行过程的每一步记着出自哪条记录&lt;/li&gt;&lt;li&gt;fix(push): 作废不会丢，也不会晚到伤着新登记&lt;/li&gt;&lt;li&gt;fix(ios): 点开的系统记录在前面的话变长后不再自己收回&lt;/li&gt;&lt;li&gt;fix(server): 构建出来的线程沿用主进程的启动参数&lt;/li&gt;&lt;li&gt;docs: 推送中转——部署步骤、谁看得到什么、中转存什么，附 nginx 模板&lt;/li&gt;&lt;li&gt;feat(ios): 通知内容在手机上解密；Hub 没有密钥时经推送中转登记&lt;/li&gt;&lt;li&gt;fix(ios): 头像图跟着连接走，断开后不再拉不再存；同一网址换账号不串图&lt;/li&gt;&lt;li&gt;fix(ios): 收起再点开不接上一次的页，哪一行里面变了都跟上&lt;/li&gt;&lt;li&gt;fix(server): 执行过程在自己的线程里算，长段落夹着上千步也只解析几遍&lt;/li&gt;&lt;li&gt;feat(ios): 大字号下项目名写全；README 补上新文件&lt;/li&gt;&lt;li&gt;feat(web): 手机通知缺省经推送中转发，自己的密钥收进「更多」；能替别的 Hub 转发&lt;/li&gt;&lt;li&gt;feat(hub): 推送中转——没有苹果密钥的 Hub 也能给 iPhone 发通知，内容端到端加密&lt;/li&gt;&lt;/ul&gt;</description>
+        <enclosure url="https://github.com/noroot777/navi/releases/download/v0.5.1/Navi-0.5.1.dmg" length="79628191" type="application/octet-stream" sparkle:edSignature="/D4UM9VZ8uhgzcswNF0tw671EQJSo/8OVYM76SCs3go0AfXjuazrpg+oD0LKN+wDX0X01qdz5KXlEEnb5NfgAA=="></enclosure>
+      </item>
+    <item>
         <title>0.5.0</title>
         <pubDate>Wed, 30 Dec 2026 02:56:59 GMT</pubDate>
         <sparkle:version>20261230.020831</sparkle:version>
@@ -206,6 +216,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
       </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3OOjWxAC8TvRHEJ/2kabe4f6tKJ0192QpkK6Y16eiFdc1pqYR2LABQOdUloJQizIZjLCsKbVYplVVCB+WF5fAg==
-length: 63113
+edSignature: NACcnAZT+Dv2tqUqOdN14Adxl3XNwIjgtXMDazFpzpzF/8uhK0ur+I8gpq9aOPS7owH9zkBY/WwaKQhqsNivCA==
+length: 66765
 -->
